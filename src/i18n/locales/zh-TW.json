@@ -107,7 +107,8 @@
     "plugin_store": "插件商店",
     "config_management": "設定面板",
     "logs": "記錄檢視",
-    "system_info": "中心資訊"
+    "system_info": "中心資訊",
+    "usage": "用量"
   },
   "nav_groups": {
     "operate": "運行",
@@ -127,7 +128,8 @@
     "plugin_store": "探索並安裝插件",
     "logs": "請求追蹤與排查",
     "config_management": "閘道基礎設定",
-    "system_info": "運行與診斷資訊"
+    "system_info": "運行與診斷資訊",
+    "usage": "用量歸因"
   },
   "dashboard": {
     "hero_verdict_good": "運行平穩",
@@ -2249,5 +2251,29 @@
     "unavailable": "重置暫不可用。",
     "rate_limited": "請求過於頻繁。",
     "auth_error": "授權遭拒。"
+  },
+  "usage": {
+    "title": "用量歸因",
+    "subtitle": "在不保存提示詞或回覆正文的情況下查看代理用量去向。",
+    "group_by": "分組",
+    "period": "期間",
+    "days": "{{count}} 天",
+    "load_failed": "無法載入用量歸因",
+    "empty": "暫無用量記錄",
+    "empty_hint": "在代理設定中啟用歸因後，等待請求產生記錄。",
+    "requests": "{{count}} 個請求",
+    "tokens": "{{count}} 個令牌",
+    "requests_header": "請求",
+    "tokens_header": "令牌",
+    "failures_header": "失敗",
+    "groups": {
+      "user": "使用者",
+      "project": "專案",
+      "business": "業務",
+      "computer": "電腦",
+      "client": "用戶端",
+      "provider": "提供商",
+      "model": "模型"
+    }
   }
 }

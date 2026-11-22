@@ -107,7 +107,8 @@
     "plugin_store": "插件商店",
     "config_management": "配置面板",
     "logs": "日志查看",
-    "system_info": "中心信息"
+    "system_info": "中心信息",
+    "usage": "用量"
   },
   "nav_groups": {
     "operate": "运行",
@@ -127,7 +128,8 @@
     "plugin_store": "发现并安装插件",
     "logs": "请求追踪与排查",
     "config_management": "网关基础配置",
-    "system_info": "运行与诊断信息"
+    "system_info": "运行与诊断信息",
+    "usage": "用量归因"
   },
   "dashboard": {
     "hero_verdict_good": "运行平稳",
@@ -2223,5 +2225,29 @@
     "unavailable": "重置暂不可用。",
     "rate_limited": "请求过于频繁。",
     "auth_error": "授权被拒绝。"
+  },
+  "usage": {
+    "title": "用量归因",
+    "subtitle": "在不保存提示词或回复正文的情况下查看代理用量去向。",
+    "group_by": "分组",
+    "period": "周期",
+    "days": "{{count}} 天",
+    "load_failed": "无法加载用量归因",
+    "empty": "暂无用量记录",
+    "empty_hint": "在代理配置中启用归因后，等待请求产生记录。",
+    "requests": "{{count}} 个请求",
+    "tokens": "{{count}} 个令牌",
+    "requests_header": "请求",
+    "tokens_header": "令牌",
+    "failures_header": "失败",
+    "groups": {
+      "user": "用户",
+      "project": "项目",
+      "business": "业务",
+      "computer": "计算机",
+      "client": "客户端",
+      "provider": "提供商",
+      "model": "模型"
+    }
   }
 }
