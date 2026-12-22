@@ -3,6 +3,7 @@ export * from './apiCall';
 export * from './antigravitySubscription';
 export * from './apiKeyUsage';
 export * from './usageAttribution';
+export * from './geminiBilling';
 export * from './config';
 export * from './configFile';
 export * from './apiKeys';

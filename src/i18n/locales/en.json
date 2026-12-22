@@ -2250,6 +2250,23 @@
       "client": "Client",
       "provider": "Provider",
       "model": "Model"
+    },
+    "gemini": {
+      "title": "Gemini spend this month",
+      "subtitle": "Google-billed, from each billing account's BigQuery export. Counts use outside the proxy too.",
+      "project": "Project",
+      "spent": "Spent vs cap",
+      "left": "Left",
+      "updated": "Google data through",
+      "spent_of_cap": "{{spent}} of {{cap}}",
+      "meter_label": "{{project}} spend against its monthly cap",
+      "credits": "{{amount}} covered by credits",
+      "capped": "Capped",
+      "no_data_yet": "No charges yet",
+      "stale": "Showing earlier figures; last refresh failed: {{error}}",
+      "footnote": "Google's export runs a few hours behind. Checked {{checked}}.",
+      "not_configured": "Not set up yet: add observability.gemini-billing to the proxy config once the billing exports exist.",
+      "load_failed": "Could not load Gemini spend"
     }
   }
 }

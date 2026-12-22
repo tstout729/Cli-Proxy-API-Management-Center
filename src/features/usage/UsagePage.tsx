@@ -6,6 +6,7 @@ import { Select } from '@/components/ui/Select';
 import { useHeaderRefresh } from '@/hooks/useHeaderRefresh';
 import { useAuthStore } from '@/stores';
 import { usageAttributionApi, type UsageGroupBy, type UsageSnapshot } from '@/services/api';
+import { GeminiSpendCard } from './GeminiSpendCard';
 import styles from './UsagePage.module.scss';
 
 const GROUPS: UsageGroupBy[] = ['user', 'project', 'business', 'computer', 'client', 'provider', 'model'];
@@ -72,6 +73,8 @@ export function UsagePage() {
           />
         </div>
       </header>
+
+      <GeminiSpendCard />
 
       {error ? <div className={styles.error}>{error}</div> : null}
       {loading ? <Card><p>{t('common.loading')}</p></Card> : null}

@@ -2274,6 +2274,23 @@
       "client": "用戶端",
       "provider": "提供商",
       "model": "模型"
+    },
+    "gemini": {
+      "title": "本月 Gemini 支出",
+      "subtitle": "Google 計費資料，來自各帳單帳戶的 BigQuery 匯出，包含代理之外的使用。",
+      "project": "專案",
+      "spent": "已用 / 上限",
+      "left": "剩餘",
+      "updated": "Google 資料截至",
+      "spent_of_cap": "{{spent}} / {{cap}}",
+      "meter_label": "{{project}} 本月支出相對上限",
+      "credits": "{{amount}} 由抵免額支付",
+      "capped": "已達上限",
+      "no_data_yet": "尚無費用",
+      "stale": "顯示較早資料；上次重新整理失敗：{{error}}",
+      "footnote": "Google 匯出會延遲數小時。檢查時間 {{checked}}。",
+      "not_configured": "尚未設定：帳單匯出就緒後，在代理設定中加入 observability.gemini-billing。",
+      "load_failed": "無法載入 Gemini 支出"
     }
   }
 }

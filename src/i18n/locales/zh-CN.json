@@ -2248,6 +2248,23 @@
       "client": "客户端",
       "provider": "提供商",
       "model": "模型"
+    },
+    "gemini": {
+      "title": "本月 Gemini 支出",
+      "subtitle": "Google 计费数据，来自各结算账号的 BigQuery 导出，包含代理之外的使用。",
+      "project": "项目",
+      "spent": "已用 / 上限",
+      "left": "剩余",
+      "updated": "Google 数据截至",
+      "spent_of_cap": "{{spent}} / {{cap}}",
+      "meter_label": "{{project}} 本月支出相对上限",
+      "credits": "{{amount}} 由抵扣额度支付",
+      "capped": "已达上限",
+      "no_data_yet": "暂无费用",
+      "stale": "显示较早数据；上次刷新失败：{{error}}",
+      "footnote": "Google 导出会延迟数小时。检查时间 {{checked}}。",
+      "not_configured": "尚未配置：结算导出就绪后，在代理配置中添加 observability.gemini-billing。",
+      "load_failed": "无法加载 Gemini 支出"
     }
   }
 }
