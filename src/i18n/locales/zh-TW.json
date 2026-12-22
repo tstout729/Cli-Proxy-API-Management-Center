@@ -107,7 +107,8 @@
     "plugin_store": "插件商店",
     "config_management": "設定面板",
     "logs": "記錄檢視",
-    "system_info": "中心資訊"
+    "system_info": "中心資訊",
+    "usage": "用量"
   },
   "nav_groups": {
     "operate": "運行",
@@ -127,7 +128,8 @@
     "plugin_store": "探索並安裝插件",
     "logs": "請求追蹤與排查",
     "config_management": "閘道基礎設定",
-    "system_info": "運行與診斷資訊"
+    "system_info": "運行與診斷資訊",
+    "usage": "用量歸因"
   },
   "dashboard": {
     "hero_verdict_good": "運行平穩",
@@ -2249,5 +2251,46 @@
     "unavailable": "重置暫不可用。",
     "rate_limited": "請求過於頻繁。",
     "auth_error": "授權遭拒。"
+  },
+  "usage": {
+    "title": "用量歸因",
+    "subtitle": "在不保存提示詞或回覆正文的情況下查看代理用量去向。",
+    "group_by": "分組",
+    "period": "期間",
+    "days": "{{count}} 天",
+    "load_failed": "無法載入用量歸因",
+    "empty": "暫無用量記錄",
+    "empty_hint": "在代理設定中啟用歸因後，等待請求產生記錄。",
+    "requests": "{{count}} 個請求",
+    "tokens": "{{count}} 個令牌",
+    "requests_header": "請求",
+    "tokens_header": "令牌",
+    "failures_header": "失敗",
+    "groups": {
+      "user": "使用者",
+      "project": "專案",
+      "business": "業務",
+      "computer": "電腦",
+      "client": "用戶端",
+      "provider": "提供商",
+      "model": "模型"
+    },
+    "gemini": {
+      "title": "本月 Gemini 支出",
+      "subtitle": "Google 計費資料，來自各帳單帳戶的 BigQuery 匯出，包含代理之外的使用。",
+      "project": "專案",
+      "spent": "已用 / 上限",
+      "left": "剩餘",
+      "updated": "Google 資料截至",
+      "spent_of_cap": "{{spent}} / {{cap}}",
+      "meter_label": "{{project}} 本月支出相對上限",
+      "credits": "{{amount}} 由抵免額支付",
+      "capped": "已達上限",
+      "no_data_yet": "尚無費用",
+      "stale": "顯示較早資料；上次重新整理失敗：{{error}}",
+      "footnote": "Google 匯出會延遲數小時。檢查時間 {{checked}}。",
+      "not_configured": "尚未設定：帳單匯出就緒後，在代理設定中加入 observability.gemini-billing。",
+      "load_failed": "無法載入 Gemini 支出"
+    }
   }
 }

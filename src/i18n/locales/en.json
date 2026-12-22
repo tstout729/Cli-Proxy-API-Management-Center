@@ -107,7 +107,8 @@
     "plugin_store": "Plugin Store",
     "config_management": "Config Panel",
     "logs": "Logs Viewer",
-    "system_info": "Management Center Info"
+    "system_info": "Management Center Info",
+    "usage": "Usage"
   },
   "nav_groups": {
     "operate": "Operate",
@@ -127,7 +128,8 @@
     "plugin_store": "Discover & install plugins",
     "logs": "Request tracing",
     "config_management": "Gateway configuration",
-    "system_info": "Runtime & diagnostics"
+    "system_info": "Runtime & diagnostics",
+    "usage": "Usage attribution"
   },
   "dashboard": {
     "hero_verdict_good": "All systems steady",
@@ -2225,5 +2227,46 @@
     "unavailable": "Resets are currently unavailable.",
     "rate_limited": "Request rate limited.",
     "auth_error": "Authorization was refused."
+  },
+  "usage": {
+    "title": "Usage attribution",
+    "subtitle": "See where proxy usage is going without storing prompt or response bodies.",
+    "group_by": "Group by",
+    "period": "Period",
+    "days": "{{count}} days",
+    "load_failed": "Could not load usage attribution",
+    "empty": "No usage recorded",
+    "empty_hint": "Enable attribution in the proxy configuration and wait for requests to arrive.",
+    "requests": "{{count}} requests",
+    "tokens": "{{count}} tokens",
+    "requests_header": "Requests",
+    "tokens_header": "Tokens",
+    "failures_header": "Failures",
+    "groups": {
+      "user": "User",
+      "project": "Project",
+      "business": "Business",
+      "computer": "Computer",
+      "client": "Client",
+      "provider": "Provider",
+      "model": "Model"
+    },
+    "gemini": {
+      "title": "Gemini spend this month",
+      "subtitle": "Google-billed, from each billing account's BigQuery export. Counts use outside the proxy too.",
+      "project": "Project",
+      "spent": "Spent vs cap",
+      "left": "Left",
+      "updated": "Google data through",
+      "spent_of_cap": "{{spent}} of {{cap}}",
+      "meter_label": "{{project}} spend against its monthly cap",
+      "credits": "{{amount}} covered by credits",
+      "capped": "Capped",
+      "no_data_yet": "No charges yet",
+      "stale": "Showing earlier figures; last refresh failed: {{error}}",
+      "footnote": "Google's export runs a few hours behind. Checked {{checked}}.",
+      "not_configured": "Not set up yet: add observability.gemini-billing to the proxy config once the billing exports exist.",
+      "load_failed": "Could not load Gemini spend"
+    }
   }
 }
