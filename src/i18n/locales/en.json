@@ -107,7 +107,8 @@
     "plugin_store": "Plugin Store",
     "config_management": "Config Panel",
     "logs": "Logs Viewer",
-    "system_info": "Management Center Info"
+    "system_info": "Management Center Info",
+    "usage": "Usage"
   },
   "nav_groups": {
     "operate": "Operate",
@@ -127,7 +128,8 @@
     "plugin_store": "Discover & install plugins",
     "logs": "Request tracing",
     "config_management": "Gateway configuration",
-    "system_info": "Runtime & diagnostics"
+    "system_info": "Runtime & diagnostics",
+    "usage": "Usage attribution"
   },
   "dashboard": {
     "hero_verdict_good": "All systems steady",
@@ -2225,5 +2227,99 @@
     "unavailable": "Resets are currently unavailable.",
     "rate_limited": "Request rate limited.",
     "auth_error": "Authorization was refused."
+  },
+  "usage": {
+    "title": "Usage attribution & diagnostics",
+    "subtitle": "Pinpoint who and what is burning proxy quota without storing prompt or response bodies.",
+    "group_by": "Group by",
+    "sort_by": "Sort by",
+    "period": "Period",
+    "days": "{{count}} days",
+    "periods": {
+      "24h": "24h",
+      "7d": "7d",
+      "30d": "30d",
+      "90d": "90d"
+    },
+    "all_providers": "All providers",
+    "active_filters": "Filtered by",
+    "clear_filters": "Clear all",
+    "summary_label": "Usage summary",
+    "load_failed": "Could not load usage diagnostics",
+    "empty": "No usage recorded",
+    "empty_hint": "Enable attribution in the proxy configuration and wait for requests to arrive.",
+    "requests": "{{count}} requests",
+    "tokens": "{{count}} tokens",
+    "total_short": "total",
+    "failures_short": "failed",
+    "actors_short": "callers",
+    "models_short": "models",
+    "alerts_title": "Culprit alerts & optimization opportunities",
+    "drill_down": "Drill down",
+    "trend_title": "Usage trend",
+    "unlabeled_title": "Unlabeled API keys",
+    "no_sessions": "No session-tagged requests in this window yet. Sessions are recorded automatically on new requests.",
+    "no_recent": "No recent events match the current filters.",
+    "requests_header": "Requests",
+    "tokens_header": "Total tokens",
+    "input_header": "Uncached in",
+    "output_header": "Output",
+    "est_usd_header": "Est. API $",
+    "avg_req_header": "Avg/req",
+    "cache_header": "Cache hit",
+    "cache_rw_header": "Cache R/W",
+    "over_200k_header": ">200k",
+    "failures_header": "Failed",
+    "share_header": "Share",
+    "max_ctx_header": "Max ctx",
+    "latency_header": "Latency",
+    "time_header": "Time",
+    "models_header": "Models",
+    "last_seen_header": "Last seen",
+    "kpi": {
+      "est_usd": "Est. API equiv",
+      "api_equiv_hint": "Weighted by model tier",
+      "opus_share": "Opus is {{pct}} of Claude",
+      "output_tokens": "Output tokens",
+      "cache_hit": "Cache hit rate",
+      "cache_pending": "Populates on new requests",
+      "over_200k": ">200k context calls",
+      "overnight_share": "{{pct}} overnight (10p-6a)",
+      "failure_rate": "Failure rate",
+      "tracked_sessions": "Tracked sessions"
+    },
+    "tabs": {
+      "breakdown": "Breakdown",
+      "culprits": "Caller x Model",
+      "sessions": "Top Sessions",
+      "recent": "Recent Requests"
+    },
+    "sorts": {
+      "estimated_usd": "Est. API $",
+      "output_tokens": "Output tokens",
+      "total_tokens": "Total tokens",
+      "input_tokens": "Uncached input",
+      "cache_creation_tokens": "Cache writes",
+      "requests": "Requests",
+      "failed": "Failures",
+      "over_200k": ">200k calls"
+    },
+    "groups": {
+      "actor": "Caller (User / App)",
+      "user": "User",
+      "project": "Project",
+      "business": "Business",
+      "computer": "Computer",
+      "client": "Client key",
+      "feature": "Feature / Task",
+      "provider": "Provider",
+      "model": "Model",
+      "account": "Upstream account",
+      "user_agent": "Client app (UA)",
+      "reasoning_effort": "Reasoning effort",
+      "status_code": "Status code",
+      "endpoint": "Endpoint",
+      "session": "Session"
+    }
   }
 }
